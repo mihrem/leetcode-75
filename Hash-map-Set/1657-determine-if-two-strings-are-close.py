@@ -16,4 +16,4 @@ class Solution:
             count2[char]+=1
           else:
             count2[char]=1
-        return sorted(count1.values())==sorted(count2.values())
+        return sorted(count1.values())==sorted(count2.value)
